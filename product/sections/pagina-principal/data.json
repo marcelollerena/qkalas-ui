@@ -1,0 +1,282 @@
+{
+  "_meta": {
+    "description": "Datos de muestra para la landing page B2B de QKALA'S (sección única `pagina-principal`). Todo el copy está en español, con tono profesional, institucional y orientado a clientes empresariales. Usado por el preview wrapper PaginaPrincipal.tsx y pasado por props al componente exportable LandingPage.",
+    "models": {
+      "hero": "Contenido del bloque hero: badge, título, subtítulo y CTAs.",
+      "experience": "Bloque de trayectoria: título, copy, 4 estadísticas institucionales y 4 pilares.",
+      "valueBlocks": "Tres tarjetas de propuesta de valor (continuidad, certificación, tradición).",
+      "categorias": "Tres categorías de producto: quesos madurados, mozzarella y mantequilla.",
+      "productos": "Nueve productos en orden de prioridad comercial con presentaciones y empaque al vacío.",
+      "clientes": "Once canales de cliente empresarial atendidos por QKALA'S.",
+      "calidad": "Bloque de calidad: intro, 4 procesos controlados y 4 certificaciones placeholder.",
+      "cobertura": "Bloque de cobertura nacional: intro, regiones, zonas de influencia y métricas.",
+      "razones": "Cuatro razones para elegir a QKALA'S como proveedor.",
+      "ctaBanner": "Banda CTA intermedia con titular, subtítulo y botón.",
+      "formulario": "Configuración del formulario corto de solicitud comercial: campos de contacto, mensaje opcional y mensajes de estado."
+    },
+    "relationships": [
+      "Cada Producto pertenece a una Categoria (mozzarella, quesos-madurados, mantequilla).",
+      "Cada Producto tiene varias PresentacionComercial (5kg, 3kg, 1kg, 0.5kg, y 0.2kg sólo para mozzarella).",
+      "El formulario captura sólo datos de contacto; el equipo comercial completa el perfil (canal, producto, volumen) en la llamada de seguimiento."
+    ]
+  },
+  "hero": {
+    "badge": "30 años de trayectoria",
+    "titulo": "Quesos QKALA’S, tradición en cada bocado",
+    "subtitulo": "Productos lácteos naturales, estandarizados y certificados para empresas que buscan calidad, confianza y abastecimiento seguro.",
+    "introInstitucional": "Un socio comercial seguro y de bajo riesgo, con amplia trayectoria en el mercado, procesos confiables y productos lácteos elaborados bajo estándares de calidad.",
+    "ctaPrimario": { "label": "Solicitar información comercial", "href": "#contacto" },
+    "ctaSecundario": { "label": "Ver productos", "href": "#productos" },
+    "viñetas": [
+      "Quesos madurados, mozzarella y mantequilla",
+      "Presentaciones empresariales empacadas al vacío",
+      "Cobertura comercial a nivel nacional"
+    ]
+  },
+  "experience": {
+    "eyebrow": "Nuestra trayectoria",
+    "titulo": "30 años construyendo confianza en el mercado lácteo",
+    "copy": "Durante tres décadas, QKALA’S ha crecido paso a paso hasta consolidarse como una empresa referente en el rubro lácteo del sur del país. Nuestro compromiso con la calidad, la seguridad alimentaria y la satisfacción de nuestros clientes nos permite ofrecer productos confiables, estandarizados y alineados con las exigencias del mercado empresarial.",
+    "stats": [
+      { "valor": "30+", "label": "Años en el mercado", "descripcion": "Trayectoria continua en la industria láctea peruana." },
+      { "valor": "3", "label": "Categorías de producto", "descripcion": "Quesos madurados, mozzarella y mantequilla." },
+      { "valor": "11", "label": "Canales atendidos", "descripcion": "Empresas, distribuidores e instituciones." },
+      { "valor": "Nacional", "label": "Cobertura comercial", "descripcion": "Zonas de influencia a nivel nacional." }
+    ],
+    "pilares": [
+      { "titulo": "Empresa formal", "descripcion": "L C CHEESE KALAS E.I.R.L. — operación corporativa con respaldo legal y tributario." },
+      { "titulo": "Equipo comprometido", "descripcion": "Personas con experiencia en producción láctea y atención a clientes empresariales." },
+      { "titulo": "Bienestar y salud", "descripcion": "Procesos enfocados en seguridad alimentaria y bienestar del consumidor final." },
+      { "titulo": "Responsabilidad ambiental", "descripcion": "Cuidado del entorno y manejo responsable de recursos en cada etapa productiva." }
+    ]
+  },
+  "valueBlocks": [
+    {
+      "id": "continuidad",
+      "icono": "ShieldCheck",
+      "titulo": "Garantía de continuidad",
+      "descripcion": "Experiencia y capacidad comercial para atender clientes empresariales que requieren un abastecimiento estable y recurrente."
+    },
+    {
+      "id": "estandarizacion",
+      "icono": "BadgeCheck",
+      "titulo": "Productos estandarizados y certificados",
+      "descripcion": "Procesos controlados orientados a mantener calidad consistente en cada lote y presentación."
+    },
+    {
+      "id": "tradicion",
+      "icono": "Leaf",
+      "titulo": "Tradición y naturalidad",
+      "descripcion": "Procesos naturales y tradicionales que preservan el sabor y la identidad de nuestros productos lácteos."
+    }
+  ],
+  "categorias": [
+    {
+      "id": "mozzarella",
+      "nombre": "Mozzarella",
+      "descripcion": "Mozzarella de elaboración propia, presentaciones empresariales empacadas al vacío para pizzerías, restaurantes y distribución."
+    },
+    {
+      "id": "quesos-madurados",
+      "nombre": "Quesos madurados",
+      "descripcion": "Familia de quesos madurados con perfiles diferenciados para canales modernos, HORECA e instituciones."
+    },
+    {
+      "id": "mantequilla",
+      "nombre": "Mantequilla",
+      "descripcion": "Mantequilla con sal y sin sal, en presentaciones empresariales para panaderías, catering y food service."
+    }
+  ],
+  "productos": [
+    {
+      "id": "queso-mozzarella",
+      "nombre": "Queso mozzarella",
+      "categoria": "mozzarella",
+      "categoriaLabel": "Mozzarella",
+      "descripcion": "Mozzarella de cuajo, textura uniforme y fundido controlado. Pensada para pizzerías, restaurantes y servicios de food service.",
+      "presentaciones": ["5 kg", "3 kg", "1 kg", "0.5 kg", "0.2 kg"],
+      "empaqueAlVacio": true,
+      "prioridad": 1,
+      "destacado": true
+    },
+    {
+      "id": "queso-parmesano",
+      "nombre": "Queso parmesano",
+      "categoria": "quesos-madurados",
+      "categoriaLabel": "Quesos madurados",
+      "descripcion": "Queso de pasta dura con maduración prolongada. Sabor concentrado e ideal para rallar en cocina profesional.",
+      "presentaciones": ["5 kg", "3 kg", "1 kg", "0.5 kg"],
+      "empaqueAlVacio": true,
+      "prioridad": 2
+    },
+    {
+      "id": "queso-paria",
+      "nombre": "Queso paria",
+      "categoria": "quesos-madurados",
+      "categoriaLabel": "Quesos madurados",
+      "descripcion": "Queso andino tradicional, pasta semidura y perfil ligeramente salado. Versátil para canal moderno e instituciones.",
+      "presentaciones": ["5 kg", "3 kg", "1 kg", "0.5 kg"],
+      "empaqueAlVacio": true,
+      "prioridad": 3
+    },
+    {
+      "id": "queso-gouda",
+      "nombre": "Queso gouda",
+      "categoria": "quesos-madurados",
+      "categoriaLabel": "Quesos madurados",
+      "descripcion": "Pasta semidura de sabor suave y maduración media. Excelente para tablas, sándwiches y servicios HORECA.",
+      "presentaciones": ["5 kg", "3 kg", "1 kg", "0.5 kg"],
+      "empaqueAlVacio": true,
+      "prioridad": 4
+    },
+    {
+      "id": "queso-andino",
+      "nombre": "Queso andino",
+      "categoria": "quesos-madurados",
+      "categoriaLabel": "Quesos madurados",
+      "descripcion": "Queso de identidad regional con perfil suave y consistente. Ideal para retail moderno y canales mayoristas.",
+      "presentaciones": ["5 kg", "3 kg", "1 kg", "0.5 kg"],
+      "empaqueAlVacio": true,
+      "prioridad": 5
+    },
+    {
+      "id": "queso-tilsit",
+      "nombre": "Queso tilsit",
+      "categoria": "quesos-madurados",
+      "categoriaLabel": "Quesos madurados",
+      "descripcion": "Pasta semidura con notas suaves y leve picor en maduración. Apto para sandwicheras, cafeterías y catering.",
+      "presentaciones": ["5 kg", "3 kg", "1 kg", "0.5 kg"],
+      "empaqueAlVacio": true,
+      "prioridad": 6
+    },
+    {
+      "id": "queso-edam",
+      "nombre": "Queso edam",
+      "categoria": "quesos-madurados",
+      "categoriaLabel": "Quesos madurados",
+      "descripcion": "Queso semiduro de sabor balanceado y rendimiento alto. Excelente opción para supermercados y distribución.",
+      "presentaciones": ["5 kg", "3 kg", "1 kg", "0.5 kg"],
+      "empaqueAlVacio": true,
+      "prioridad": 7
+    },
+    {
+      "id": "mantequilla-con-sal",
+      "nombre": "Mantequilla con sal",
+      "categoria": "mantequilla",
+      "categoriaLabel": "Mantequilla",
+      "descripcion": "Mantequilla tradicional con sal, textura cremosa y sabor característico. Pensada para panaderías y food service.",
+      "presentaciones": ["5 kg", "3 kg", "1 kg", "0.5 kg"],
+      "empaqueAlVacio": true,
+      "prioridad": 8
+    },
+    {
+      "id": "mantequilla-sin-sal",
+      "nombre": "Mantequilla sin sal",
+      "categoria": "mantequilla",
+      "categoriaLabel": "Mantequilla",
+      "descripcion": "Mantequilla sin sal, ideal para pastelería, repostería y aplicaciones donde se requiere control de sodio.",
+      "presentaciones": ["5 kg", "3 kg", "1 kg", "0.5 kg"],
+      "empaqueAlVacio": true,
+      "prioridad": 9
+    }
+  ],
+  "clientes": [
+    { "id": "canal-moderno", "nombre": "Canal moderno", "descripcion": "Cadenas y formatos modernos con altos estándares de abastecimiento.", "icono": "Building2" },
+    { "id": "distribuidores-mayoristas", "nombre": "Distribuidores mayoristas", "descripcion": "Operadores con red comercial y necesidad de volumen continuo.", "icono": "Truck" },
+    { "id": "instituciones", "nombre": "Instituciones", "descripcion": "Organizaciones públicas y privadas con compras programadas.", "icono": "Landmark" },
+    { "id": "hoteles", "nombre": "Hoteles", "descripcion": "Cadenas y hoteles boutique que exigen consistencia y servicio.", "icono": "BedDouble" },
+    { "id": "restaurantes", "nombre": "Restaurantes", "descripcion": "Cocinas profesionales que buscan producto estandarizado.", "icono": "Utensils" },
+    { "id": "cafeterias", "nombre": "Cafeterías", "descripcion": "Cafés y panaderías especializadas con foco en sabor.", "icono": "Coffee" },
+    { "id": "supermercados", "nombre": "Supermercados", "descripcion": "Retail moderno con presentaciones empresariales y empaque al vacío.", "icono": "ShoppingCart" },
+    { "id": "minimarkets", "nombre": "Minimarkets", "descripcion": "Tiendas de cercanía con rotación constante.", "icono": "Store" },
+    { "id": "panaderias", "nombre": "Panaderías", "descripcion": "Producción artesanal e industrial de panificación.", "icono": "Wheat" },
+    { "id": "catering", "nombre": "Catering", "descripcion": "Servicios de eventos y alimentación corporativa.", "icono": "ChefHat" },
+    { "id": "canales-de-distribucion", "nombre": "Canales de distribución", "descripcion": "Operadores logísticos y comerciales con cobertura regional.", "icono": "Network" }
+  ],
+  "calidad": {
+    "eyebrow": "Calidad y certificaciones",
+    "titulo": "Calidad respaldada por procesos seguros y certificados",
+    "copy": "En QKALA’S cuidamos cada etapa del proceso para ofrecer productos seguros, confiables y alineados con los estándares que exigen nuestros clientes empresariales.",
+    "procesos": [
+      { "id": "materia-prima", "icono": "Sprout", "titulo": "Selección de materia prima", "descripcion": "Leche evaluada en origen con controles de calidad antes de entrar a la línea de producción." },
+      { "id": "produccion-controlada", "icono": "FlaskConical", "titulo": "Producción controlada", "descripcion": "Parámetros de temperatura, acidez y maduración estandarizados en cada lote." },
+      { "id": "empaque-vacio", "icono": "Package", "titulo": "Empaque al vacío", "descripcion": "Sellado al vacío para conservar frescura, sabor y trazabilidad en el transporte." },
+      { "id": "trazabilidad", "icono": "ScanLine", "titulo": "Trazabilidad", "descripcion": "Identificación de lote y proceso desde la recepción de leche hasta el despacho final." }
+    ],
+    "certificaciones": [
+      { "id": "registro-sanitario", "nombre": "Registro Sanitario", "descripcion": "Productos amparados por registro sanitario vigente." },
+      { "id": "hccp", "nombre": "Sistema HACCP", "descripcion": "Análisis de Peligros y Puntos Críticos de Control en línea de producción." },
+      { "id": "bpm", "nombre": "Buenas Prácticas de Manufactura", "descripcion": "Procedimientos BPM aplicados a las áreas productivas." },
+      { "id": "iso", "nombre": "Estándares ISO", "descripcion": "Alineación con buenas prácticas internacionales de calidad alimentaria." }
+    ],
+    "nota": "Los logos oficiales de las certificaciones se incorporarán en una actualización futura. El espacio está preparado para reemplazarlos sin afectar el diseño."
+  },
+  "cobertura": {
+    "eyebrow": "Cobertura nacional",
+    "titulo": "Abastecimiento para empresas a nivel nacional",
+    "copy": "QKALA’S cuenta con zonas de influencia a nivel nacional, atendiendo a empresas y canales de distribución que requieren productos lácteos de calidad, continuidad y confianza comercial.",
+    "regiones": [
+      { "id": "lima", "nombre": "Lima Metropolitana", "descripcion": "Atención a canal moderno, HORECA, catering y distribución." },
+      { "id": "sur", "nombre": "Sur del Perú", "descripcion": "Origen operativo, con atención a empresas e instituciones." },
+      { "id": "norte", "nombre": "Norte", "descripcion": "Cobertura comercial a distribuidores regionales." },
+      { "id": "centro", "nombre": "Centro", "descripcion": "Atención a canal moderno y panaderías." },
+      { "id": "oriente", "nombre": "Oriente", "descripcion": "Despachos coordinados para canales de distribución." }
+    ],
+    "metricas": [
+      { "valor": "100%", "label": "Atención nacional", "descripcion": "Servicio comercial coordinado en todas las regiones." },
+      { "valor": "B2B", "label": "Pedidos recurrentes", "descripcion": "Modalidad de abastecimiento estable para clientes empresariales." },
+      { "valor": "Vacío", "label": "Empaque controlado", "descripcion": "Todas las presentaciones se entregan empacadas al vacío." }
+    ]
+  },
+  "razones": [
+    {
+      "id": "trayectoria",
+      "indice": "01",
+      "titulo": "Trayectoria comprobada",
+      "descripcion": "30 años de experiencia respaldan la presencia de QKALA’S en el mercado lácteo peruano."
+    },
+    {
+      "id": "estandarizacion",
+      "indice": "02",
+      "titulo": "Productos certificados y estandarizados",
+      "descripcion": "Productos lácteos naturales elaborados bajo procesos seguros y controles de calidad consistentes."
+    },
+    {
+      "id": "abastecimiento",
+      "indice": "03",
+      "titulo": "Abastecimiento confiable",
+      "descripcion": "Socio comercial preparado para atender empresas, distribuidores e instituciones con continuidad."
+    },
+    {
+      "id": "tradicion",
+      "indice": "04",
+      "titulo": "Tradición en cada producto",
+      "descripcion": "Procesos tradicionales que preservan el sabor y la identidad de nuestros productos lácteos."
+    }
+  ],
+  "ctaBanner": {
+    "eyebrow": "Solicita información comercial",
+    "titulo": "Conversemos sobre cómo abastecer a tu empresa.",
+    "subtitulo": "Nuestro equipo comercial puede asesorarte en productos, presentaciones y atención para canales empresariales.",
+    "cta": { "label": "Solicitar información comercial", "href": "#contacto" }
+  },
+  "formulario": {
+    "eyebrow": "Contacto comercial",
+    "titulo": "Solicita información comercial",
+    "subtitulo": "Déjanos tus datos y nuestro equipo comercial se pondrá en contacto contigo para brindarte información sobre productos, presentaciones y atención para empresas.",
+    "camposRequeridos": [
+      { "name": "nombreCompleto", "label": "Nombre completo", "placeholder": "Ej. María Fernández" },
+      { "name": "empresa", "label": "Empresa", "placeholder": "Razón social o nombre comercial" },
+      { "name": "telefono", "label": "Teléfono / WhatsApp", "placeholder": "+51 999 999 999" },
+      { "name": "email", "label": "Correo electrónico", "placeholder": "nombre@empresa.com" }
+    ],
+    "mensajePlaceholder": "Cuéntanos sobre tu canal, ubicación de operación o necesidades específicas.",
+    "privacyLabel": "Acepto la política de privacidad y autorizo el uso de mis datos para fines comerciales.",
+    "submitLabel": "Enviar solicitud comercial",
+    "sendingLabel": "Enviando solicitud...",
+    "successTitle": "Solicitud recibida",
+    "successMessage": "Gracias por contactarnos. Hemos recibido tu solicitud y nuestro equipo comercial se comunicará contigo pronto.",
+    "errorTitle": "No pudimos enviar la solicitud",
+    "errorMessage": "No pudimos enviar tu solicitud. Por favor, revisa tus datos e inténtalo nuevamente."
+  }
+}
